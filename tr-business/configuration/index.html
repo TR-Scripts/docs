@@ -575,6 +575,167 @@
         data-state="closed"
         onclick="this.setAttribute('data-state', this.getAttribute('data-state') === 'closed' ? 'open' : 'closed')">
         
+        tr-deliveries
+        
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-chevron-right ml-auto transition-[stroke,rotate] duration-200 group-data-[state=open]/menu-button:rotate-90 group-data-[state=closed]/menu-button:stroke-muted-foreground">
+            <path d="m9 18 6-6-6-6"></path>
+        </svg>
+    </button>
+    <div data-state="open" data-slot="collapsible-content"
+        class="grid grid-rows-[0fr] transition-[grid-template-rows] peer-data-[state=open]/menu-button:grid-rows-[1fr] py-0.5">
+        <ul data-slot="sidebar-menu-sub" data-sidebar="menu-sub"
+            class="overflow-hidden ml-3.5 flex flex-col gap-0.5 border-l border-sidebar-border pl-2.5">
+
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-deliveries/overview/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Overview
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-deliveries/installation/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Installation
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-deliveries/configuration/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Configuration
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+        </ul>
+    </div>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    
+    <button data-slot="collapsible-trigger" data-sidebar="menu-button" data-size="default" data-active="false"
+        class="peer/menu-button group/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-open:hover:bg-sidebar-accent data-open:hover:text-sidebar-accent-foreground data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 [&amp;&gt;span:last-child]:truncate hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 text-[0.8rem] font-medium"
+        type="button" aria-expanded="true"
+        data-state="closed"
+        onclick="this.setAttribute('data-state', this.getAttribute('data-state') === 'closed' ? 'open' : 'closed')">
+        
+        tr-fish-filet
+        
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-chevron-right ml-auto transition-[stroke,rotate] duration-200 group-data-[state=open]/menu-button:rotate-90 group-data-[state=closed]/menu-button:stroke-muted-foreground">
+            <path d="m9 18 6-6-6-6"></path>
+        </svg>
+    </button>
+    <div data-state="open" data-slot="collapsible-content"
+        class="grid grid-rows-[0fr] transition-[grid-template-rows] peer-data-[state=open]/menu-button:grid-rows-[1fr] py-0.5">
+        <ul data-slot="sidebar-menu-sub" data-sidebar="menu-sub"
+            class="overflow-hidden ml-3.5 flex flex-col gap-0.5 border-l border-sidebar-border pl-2.5">
+
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-fish-filet/overview/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Overview
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-fish-filet/installation/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Installation
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-fish-filet/configuration/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Configuration
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-fish-filet/troubleshooting/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Troubleshooting
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+        </ul>
+    </div>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    
+    <button data-slot="collapsible-trigger" data-sidebar="menu-button" data-size="default" data-active="false"
+        class="peer/menu-button group/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-open:hover:bg-sidebar-accent data-open:hover:text-sidebar-accent-foreground data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 [&amp;&gt;span:last-child]:truncate hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 text-[0.8rem] font-medium"
+        type="button" aria-expanded="true"
+        data-state="closed"
+        onclick="this.setAttribute('data-state', this.getAttribute('data-state') === 'closed' ? 'open' : 'closed')">
+        
         tr-jobs
         
         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
@@ -1207,7 +1368,7 @@
     </div>
   </div>
   <div class="typography w-full flex-1 *:data-[slot=alert]:first:mt-0">
-    <p><code>config.lua</code> holds the settings below. Business types, the Discord webhook and bot token, and <code>Config.Functions</code> go in <code>config.server-only.lua</code>.</p>
+    <p>Settings live in <code>config.lua</code>. Business types, the Discord webhook and bot token, and <code>Config.Functions</code> go in <code>config.server-only.lua</code>.</p>
 <h2 id="general">General<a class="headerlink" href="#general" title="Permanent link">&para;</a></h2>
 <div class="table-wrapper"><table>
 <thead>
@@ -1226,79 +1387,79 @@
 <tr>
 <td><code>Config.Webhook</code></td>
 <td><code>false</code></td>
-<td>A Discord webhook for logs: cash, sales, staff, opening and closing.</td>
+<td>Discord webhook for logs: cash, sales, staff, opening and closing.</td>
 </tr>
 <tr>
 <td><code>Config.RegisterDistance</code></td>
 <td><code>1.5</code></td>
-<td>How close to the register for the <strong>Manage</strong> prompt.</td>
+<td>Distance for the <strong>Manage</strong> prompt.</td>
 </tr>
 <tr>
 <td><code>Config.CloseIdleOnStart</code></td>
 <td><code>60</code></td>
-<td>Seconds after server start to close every open business that nobody can serve (no clerk hired, clerk sent home, or no clerk spot), or whose clerk has nothing priced in stock (even if it's buying, unless <code>Config.StayOpenWhileBuying</code>). A <a href="../storefront/#buy-only">buy-only</a> business stays open while it has something to buy that the register can pay for. Stops abandoned businesses staying open forever. Businesses whose storage isn't ready yet are left open. <code>false</code> = off.</td>
+<td>Seconds after server start to close every open business nobody can serve (no clerk hired, clerk sent home, or no clerk spot), or whose clerk has nothing priced in stock, even if buying, unless <code>Config.StayOpenWhileBuying</code>. A <a href="../storefront/#buy-only">buy-only</a> business stays open while it has something to buy that the register can pay for. Businesses whose storage isn't ready yet are left open. <code>false</code> = off.</td>
 </tr>
 <tr>
 <td><code>Config.AllowMovement</code></td>
 <td><code>false</code></td>
-<td>Let players move while the management menu is open.</td>
+<td>Let players move with the management menu open.</td>
 </tr>
 <tr>
 <td><code>Config.Prompts.Manage</code></td>
 <td><code>"INPUT_INTERACT_OPTION1"</code></td>
-<td>The <strong>Manage</strong> key.</td>
+<td><strong>Manage</strong> key.</td>
 </tr>
 <tr>
 <td><code>Config.Prompts.Buy</code></td>
 <td><code>"INPUT_INTERACT_OPTION1"</code></td>
-<td>The <strong>Shop</strong> key at the clerk.</td>
+<td><strong>Shop</strong> key at the clerk.</td>
 </tr>
 <tr>
 <td><code>Config.BlipModifiers</code></td>
 <td><code>{ open = false, closed = "BLIP_MODIFIER_OUTSIDE_TOD" }</code></td>
-<td>The blip modifier for an owned business when open or closed, in place of tr-properties' <code>owned</code>. <code>false</code> for none.</td>
+<td>Blip modifier for an owned business when open/closed, replacing tr-properties' <code>owned</code>. <code>false</code> = none.</td>
 </tr>
 <tr>
 <td><code>Config.CounterCam</code></td>
 <td></td>
-<td>The camera on the player while they manage, and on the clerk while a customer shops: <code>offset</code>, <code>lookAt</code>, <code>fov</code>, <code>easeMs</code>. <code>shoulder</code> (<code>offset</code>, <code>lookAt</code>, <code>fov</code>) frames the over-the-shoulder register camera for properties with <a href="../installation/#businesses-in-tr-properties"><code>counterCam = "shoulder"</code></a>; its <code>lookAt</code> is a point ahead of the player.</td>
+<td>Camera on the player while managing and on the clerk while a customer shops: <code>offset</code>, <code>lookAt</code>, <code>fov</code>, <code>easeMs</code>. <code>shoulder</code> (<code>offset</code>, <code>lookAt</code>, <code>fov</code>) frames the camera for properties with <a href="../installation/#businesses-in-tr-properties"><code>counterCam = "shoulder"</code></a>; its <code>lookAt</code> is a point ahead of the player.</td>
 </tr>
 <tr>
 <td><code>Config.YearModifier</code></td>
 <td><code>0</code></td>
-<td>Years added to dates in the shift log, e.g. <code>-122</code> for 1900s RP.</td>
+<td>Years added to shift log dates, e.g. <code>-122</code> for 1900s RP.</td>
 </tr>
 <tr>
 <td><code>Config.Names</code></td>
 <td><code>{ min = 3, max = 40 }</code></td>
-<td>How long a business's name can be.</td>
+<td>Business name length.</td>
 </tr>
 <tr>
 <td><code>Config.Keys</code></td>
 <td><code>{ cut = 15.0, change = 50.0 }</code></td>
-<td>Fees for cutting a key and changing the locks, from the player's cash. <code>false</code> turns one off.</td>
+<td>Fees from the player's cash to cut a key and change the locks. <code>false</code> turns one off.</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="ranks-and-permissions">Ranks and permissions<a class="headerlink" href="#ranks-and-permissions" title="Permanent link">&para;</a></h2>
-<div class="codehilite"><pre><span></span><code><span class="nv">Config</span><span class="p">.</span><span class="py">Ranks</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="s2">"staff"</span><span class="p">,</span><span class="w"> </span><span class="s2">"manager"</span><span class="w"> </span><span class="p">}</span><span class="w">   </span><span class="c1">-- lowest first</span>
+<div class="codehilite"><pre><span></span><code><span class="nv">Config</span><span class="p">.</span><span class="py">Ranks</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="s2">"staff"</span><span class="p">,</span><span class="w"> </span><span class="s2">"manager"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="c1">-- lowest first</span>
 <span class="nv">Config</span><span class="p">.</span><span class="py">RankLabels</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">staff</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Staff"</span><span class="p">,</span><span class="w"> </span><span class="nv">manager</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Manager"</span><span class="p">,</span><span class="w"> </span><span class="nv">owner</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Owner"</span><span class="w"> </span><span class="p">}</span>
 </code></pre></div>
 
-<p>The owner (the owning character, or members of the owning job) is above every rank. Each permission names the lowest rank allowed, or <code>false</code> to turn it off:</p>
+<p>The owner (owning character, or members of the owning job) is above every rank. Each permission is the lowest rank allowed, or <code>false</code> for off:</p>
 <div class="table-wrapper"><table>
 <thead>
 <tr>
 <th>Permission</th>
 <th>Default</th>
-<th>What it allows</th>
+<th>Allows</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>toggleOpen</code></td>
 <td><code>"staff"</code></td>
-<td>Open and close the business, and send the clerk home or call them back.</td>
+<td>Open/close, and send the clerk home or call them back.</td>
 </tr>
 <tr>
 <td><code>deposit</code></td>
@@ -1313,12 +1474,12 @@
 <tr>
 <td><code>staff</code></td>
 <td><code>"owner"</code></td>
-<td>Hire, fire, promote and demote. <code>false</code> on a type with <code>roles</code>: ranks come from job grades only, and anyone hired before no longer counts. Hours and shift logs still show under <code>shifts</code>.</td>
+<td>Hire, fire, promote, demote. <code>false</code> on a type with <code>roles</code>: ranks come from job grades only and previous hires stop counting. Hours and shift logs still show under <code>shifts</code>.</td>
 </tr>
 <tr>
 <td><code>rename</code></td>
 <td><code>"owner"</code></td>
-<td>Rename the business.</td>
+<td>Rename.</td>
 </tr>
 <tr>
 <td><code>describe</code></td>
@@ -1333,41 +1494,41 @@
 <tr>
 <td><code>keys</code></td>
 <td><code>"owner"</code></td>
-<td>Cut keys and change the locks.</td>
+<td>Cut keys, change locks.</td>
 </tr>
 <tr>
 <td><code>clockIn</code></td>
 <td><code>"staff"</code></td>
-<td>Clock in at the register. Anyone can clock out.</td>
+<td>Clock in. Anyone can clock out.</td>
 </tr>
 <tr>
 <td><code>shifts</code></td>
 <td><code>"manager"</code></td>
-<td>See hours and shift logs in the staff list.</td>
+<td>See hours and shift logs.</td>
 </tr>
 <tr>
 <td><code>prices</code></td>
 <td><code>"manager"</code></td>
-<td>Set what the storefront sells and for how much. <code>false</code> makes the storefront <a href="../storefront/#buy-only">buy-only</a>.</td>
+<td>Set what the storefront sells and for how much. <code>false</code> = <a href="../storefront/#buy-only">buy-only</a>.</td>
 </tr>
 <tr>
 <td><code>buying</code></td>
 <td><code>"manager"</code></td>
-<td>Set what the clerk buys from players, for how much, and up to how many.</td>
+<td>Set what the clerk buys, for how much, and up to how many.</td>
 </tr>
 <tr>
 <td><code>clerk</code></td>
 <td><code>"owner"</code></td>
-<td>Hire and dismiss the NPC clerk.</td>
+<td>Hire and dismiss the clerk.</td>
 </tr>
 <tr>
 <td><code>ledger</code></td>
 <td><code>"owner"</code></td>
-<td>Read the ledger at the register.</td>
+<td>Read the ledger.</td>
 </tr>
 </tbody>
 </table></div>
-<p><code>Config.JobPermissions</code> overrides these for businesses owned by a job; by default it turns off <code>rename</code> and <code>keys</code>. A business type's <code>permissions</code> override both.</p>
+<p><code>Config.JobPermissions</code> overrides these for job-owned businesses (default: <code>rename</code> and <code>keys</code> off). A business type's <code>permissions</code> override both.</p>
 <h2 id="staff-and-shifts">Staff and shifts<a class="headerlink" href="#staff-and-shifts" title="Permanent link">&para;</a></h2>
 <div class="table-wrapper"><table>
 <thead>
@@ -1386,32 +1547,32 @@
 <tr>
 <td><code>Config.Staff.hireDistance</code></td>
 <td><code>5.0</code></td>
-<td>How close the new hire must stand.</td>
+<td>How close a new hire must stand.</td>
 </tr>
 <tr>
 <td><code>Config.Unattended.closeAfter</code></td>
 <td><code>5</code></td>
-<td>With no clerk serving, minutes after the last person on shift leaves (clocks out, logs off, loses the job) before the business closes. Clocking in or a clerk serving cancels it. The owner is told if they're online. <code>false</code> = stay open. A business type can set its own <code>closeUnattended</code>.</td>
+<td>With no clerk serving, minutes after the last person on shift leaves (clocks out, logs off, loses the job) before closing. Clocking in or a clerk serving cancels it. The owner is told if online. <code>false</code> = stay open. Per type: <code>closeUnattended</code>.</td>
 </tr>
 <tr>
 <td><code>Config.Unattended.clockInOnOpen</code></td>
 <td><code>true</code></td>
-<td>Opening, or sending the clerk home, with nobody serving clocks you in, unless you're on shift at another business or can't clock in here.</td>
+<td>Opening, or sending the clerk home, with nobody serving clocks you in, unless you're on shift elsewhere or can't clock in here.</td>
 </tr>
 <tr>
 <td><code>Config.StayOpenWhileBuying</code></td>
 <td><code>false</code></td>
-<td><code>true</code>: at server start, a shop with nothing in stock stays open while its clerk is buying something the register can pay for. A business type can set its own <code>stayOpenWhileBuying</code>.</td>
+<td><code>true</code>: at server start, a shop with nothing in stock stays open while its clerk is buying something the register can pay for. Per type: <code>stayOpenWhileBuying</code>.</td>
 </tr>
 <tr>
 <td><code>Config.LogBatch</code></td>
 <td><code>30</code></td>
-<td>Seconds to wait after a player's last purchase or sale at the counter before logging it. Buying or selling the same item again within that time adds to one entry ("Apple x12", with the total) in the log, the webhook and the ledger. <code>false</code> = one entry per click.</td>
+<td>Seconds after a player's last purchase or sale at the counter before it's logged. Repeats of the same item in that window merge into one entry ("Apple x12", with total) in the log, webhook and ledger. <code>false</code> = one entry per click.</td>
 </tr>
 <tr>
 <td><code>Config.Ledger.perPage</code></td>
 <td><code>25</code></td>
-<td>Ledger entries per page. Each row has a <strong>Page</strong> slider, as in tr-mail's directory.</td>
+<td>Ledger entries per page.</td>
 </tr>
 <tr>
 <td><code>Config.Shifts.block</code></td>
@@ -1426,33 +1587,34 @@
 <tr>
 <td><code>Config.Shifts.perPage</code></td>
 <td><code>10</code></td>
-<td>Shifts per page in a member's log. Each row has a <strong>Page</strong> slider, as in tr-mail's directory.</td>
+<td>Shifts per page in a member's log.</td>
 </tr>
 <tr>
 <td><code>Config.Shifts.timeFormat</code></td>
 <td><code>"%H:%M"</code></td>
-<td><code>os.date</code> format for clock-in and clock-out times.</td>
+<td><code>os.date</code> format for clock-in/out times.</td>
 </tr>
 </tbody>
 </table></div>
+<p>Paged lists have a <strong>Page</strong> slider on each row, like tr-mail's directory.</p>
 <h2 id="storefront">Storefront<a class="headerlink" href="#storefront" title="Permanent link">&para;</a></h2>
 <div class="codehilite"><pre><span></span><code><span class="nv">Config</span><span class="p">.</span><span class="py">Shop</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nv">sellItems</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">      </span><span class="c1">-- what the storefront sells: a list of item names, or false for anything</span>
-<span class="w">    </span><span class="nv">buyItems</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">       </span><span class="c1">-- what the clerk buys from players: a list, or false for anything</span>
-<span class="w">    </span><span class="nv">distance</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">2.0</span><span class="p">,</span><span class="w">         </span><span class="c1">-- how close to the clerk for the Buy prompt</span>
-<span class="w">    </span><span class="nv">spawnDistance</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">40.0</span><span class="p">,</span><span class="w">   </span><span class="c1">-- the clerk appears for players this close</span>
-<span class="w">    </span><span class="nv">maxPrice</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1000.0</span><span class="p">,</span><span class="w">      </span><span class="c1">-- highest price per item</span>
-<span class="w">    </span><span class="nv">allowSellWeapons</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w"> </span><span class="c1">-- sell weapons from storage too</span>
+<span class="w">    </span><span class="nv">sellItems</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">         </span><span class="c1">-- list of item names, or false for anything</span>
+<span class="w">    </span><span class="nv">buyItems</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">          </span><span class="c1">-- what the clerk buys; list, or false for anything</span>
+<span class="w">    </span><span class="nv">distance</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">2.0</span><span class="p">,</span><span class="w">            </span><span class="c1">-- distance for the Shop prompt</span>
+<span class="w">    </span><span class="nv">spawnDistance</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">40.0</span><span class="p">,</span><span class="w">      </span><span class="c1">-- clerk spawns for players this close</span>
+<span class="w">    </span><span class="nv">maxPrice</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1000.0</span><span class="p">,</span><span class="w">         </span><span class="c1">-- highest price per item</span>
+<span class="w">    </span><span class="nv">allowSellWeapons</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">  </span><span class="c1">-- sell weapons from storage</span>
 <span class="w">    </span><span class="nv">sellCustomWeapons</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w"> </span><span class="c1">-- also sell customized weapons</span>
-<span class="w">    </span><span class="nv">buyMaxStock</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">100</span><span class="p">,</span><span class="w">      </span><span class="c1">-- highest "buy up to" staff can set per item</span>
+<span class="w">    </span><span class="nv">buyMaxStock</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">100</span><span class="p">,</span><span class="w">         </span><span class="c1">-- highest "buy up to" per item</span>
 <span class="p">}</span>
 
 <span class="nv">Config</span><span class="p">.</span><span class="py">Clerk</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nv">hire</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">200.0</span><span class="p">,</span><span class="w">           </span><span class="c1">-- paid from the register to hire one</span>
-<span class="w">    </span><span class="nv">wage</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">25.0</span><span class="p">,</span><span class="w">            </span><span class="c1">-- from the register each server start; can't pay = they quit. false = none</span>
-<span class="w">    </span><span class="nv">cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.3</span><span class="p">,</span><span class="w">              </span><span class="c1">-- share of every sale the clerk keeps</span>
-<span class="w">    </span><span class="nv">scenario</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"WORLD_HUMAN_SHOPKEEPER"</span><span class="p">,</span><span class="w"> </span><span class="c1">-- what they do at the counter</span>
-<span class="w">    </span><span class="nv">options</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w">             </span><span class="c1">-- who can be hired</span>
+<span class="w">    </span><span class="nv">hire</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">200.0</span><span class="p">,</span><span class="w">  </span><span class="c1">-- paid from the register to hire</span>
+<span class="w">    </span><span class="nv">wage</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">25.0</span><span class="p">,</span><span class="w">   </span><span class="c1">-- from the register each server start; can't pay = they quit. false = none</span>
+<span class="w">    </span><span class="nv">cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.3</span><span class="p">,</span><span class="w">     </span><span class="c1">-- share of every sale the clerk keeps</span>
+<span class="w">    </span><span class="nv">scenario</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"WORLD_HUMAN_SHOPKEEPER"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">options</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w">    </span><span class="c1">-- who can be hired</span>
 <span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nv">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Steve"</span><span class="p">,</span><span class="w"> </span><span class="nv">model</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"U_M_M_ValGenStoreOwner_01"</span><span class="w"> </span><span class="p">},</span>
 <span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nv">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Caroline"</span><span class="p">,</span><span class="w"> </span><span class="nv">model</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"U_F_M_TumGeneralStoreOwner_01"</span><span class="w"> </span><span class="p">},</span>
 <span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nv">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Eustace"</span><span class="p">,</span><span class="w"> </span><span class="nv">model</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"U_M_M_StrGenStoreOwner_01"</span><span class="w"> </span><span class="p">},</span>
@@ -1462,7 +1624,7 @@
 
 <p>See <a href="../storefront/">Storefront</a>.</p>
 <h2 id="business-types">Business types<a class="headerlink" href="#business-types" title="Permanent link">&para;</a></h2>
-<p>Settings shared by every business of a type. A property opts in with <code>businessType = "sheriff"</code>.</p>
+<p>Shared settings for every business of a type. A property opts in with <code>businessType = "sheriff"</code>.</p>
 <div class="codehilite"><pre><span></span><code><span class="nv">Config</span><span class="p">.</span><span class="py">BusinessTypes</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nv">sheriff</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
 <span class="w">        </span><span class="nv">label</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Sheriff's Department"</span><span class="p">,</span>
@@ -1475,7 +1637,7 @@
 <span class="w">            </span><span class="nv">staff</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">job</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"leo"</span><span class="p">,</span><span class="w"> </span><span class="nv">minGrade</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="p">},</span>
 <span class="w">        </span><span class="p">},</span>
 <span class="w">        </span><span class="nv">permissions</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">deposit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"owner"</span><span class="p">,</span><span class="w"> </span><span class="nv">withdraw</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"owner"</span><span class="p">,</span><span class="w"> </span><span class="nv">staff</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w"> </span><span class="nv">prices</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w"> </span><span class="nv">clerk</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="w"> </span><span class="p">},</span>
-<span class="w">        </span><span class="nv">onShift</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">function</span><span class="p">(</span><span class="nv">src</span><span class="p">,</span><span class="w"> </span><span class="nv">id</span><span class="p">,</span><span class="w"> </span><span class="nv">block</span><span class="p">)</span><span class="w"> </span><span class="c1">-- e.g. pay by grade, only while they still hold the job</span>
+<span class="w">        </span><span class="nv">onShift</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">function</span><span class="p">(</span><span class="nv">src</span><span class="p">,</span><span class="w"> </span><span class="nv">id</span><span class="p">,</span><span class="w"> </span><span class="nv">block</span><span class="p">)</span><span class="w"> </span><span class="c1">-- e.g. pay by grade while they still hold the job</span>
 <span class="w">            </span><span class="kr">if</span><span class="w"> </span><span class="nv">jo</span><span class="p">.</span><span class="py">framework</span><span class="p">:</span><span class="nf">getJob</span><span class="p">(</span><span class="nv">src</span><span class="p">)</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s2">"leo"</span><span class="w"> </span><span class="kr">then</span><span class="w"> </span><span class="p">...</span><span class="w"> </span><span class="kr">end</span>
 <span class="w">        </span><span class="kr">end</span><span class="p">,</span>
 <span class="w">    </span><span class="p">},</span>
@@ -1496,68 +1658,68 @@
 </tr>
 <tr>
 <td><code>singleThread</code></td>
-<td><code>true</code>: every business of this type shares one Discord post. See <a href="../discord/">Discord</a>.</td>
+<td><code>true</code>: all businesses of this type share one Discord post. See <a href="../discord/">Discord</a>.</td>
 </tr>
 <tr>
 <td><code>discord</code></td>
-<td><code>false</code>: no Discord post for this type's businesses. A property's own <code>discord</code> overrides it.</td>
+<td><code>false</code>: no Discord posts for this type. A property's <code>discord</code> overrides it.</td>
 </tr>
 <tr>
 <td><code>roles</code></td>
-<td><code>[rank] = { job, minGrade }</code>: job members get the most senior rank their grade reaches instead of all being owners. An owning character is still the owner; hired staff keep a higher hired rank, unless <code>staff</code> is <code>false</code>.</td>
+<td><code>[rank] = { job, minGrade }</code>: job members get the highest rank their grade reaches instead of all being owners. An owning character is still owner; hired staff keep a higher hired rank unless <code>staff</code> is <code>false</code>.</td>
 </tr>
 <tr>
 <td><code>permissions</code></td>
-<td>Overrides <code>Config.Permissions</code> and <code>Config.JobPermissions</code>, only the keys listed. Set <code>prices</code> and <code>clerk</code> to <code>false</code> for offices with no storefront, or only <code>prices</code> for one that <a href="../storefront/#buy-only">only buys</a>.</td>
+<td>Overrides <code>Config.Permissions</code> and <code>Config.JobPermissions</code>, listed keys only. Set <code>prices</code> and <code>clerk</code> to <code>false</code> for offices with no storefront, or just <code>prices</code> for one that <a href="../storefront/#buy-only">only buys</a>.</td>
 </tr>
 <tr>
 <td><code>sellItems</code>, <code>buyItems</code></td>
-<td>This type's whitelists for selling and buying, overriding <code>Config.Shop</code>'s. See <a href="../storefront/#what-can-be-sold">What can be sold</a>.</td>
+<td>This type's whitelists, overriding <code>Config.Shop</code>'s. See <a href="../storefront/#what-can-be-sold">What can be sold</a>.</td>
 </tr>
 <tr>
 <td><code>allowSellWeapons</code></td>
-<td><code>true</code> or <code>false</code>: whether this type's storefront sells weapons, overriding <code>Config.Shop.allowSellWeapons</code>.</td>
+<td>Overrides <code>Config.Shop.allowSellWeapons</code>.</td>
 </tr>
 <tr>
 <td><code>sellCustomWeapons</code></td>
-<td><code>true</code> or <code>false</code>: whether this type's storefront also sells customized weapons, overriding <code>Config.Shop.sellCustomWeapons</code>. See <a href="../storefront/#weapons">Weapons</a>.</td>
+<td>Overrides <code>Config.Shop.sellCustomWeapons</code>. See <a href="../storefront/#weapons">Weapons</a>.</td>
 </tr>
 <tr>
 <td><code>buyMaxStock</code></td>
-<td>The highest "buy up to" staff can set per item for this type, overriding <code>Config.Shop.buyMaxStock</code>.</td>
+<td>Overrides <code>Config.Shop.buyMaxStock</code>.</td>
 </tr>
 <tr>
 <td><code>clerks</code></td>
-<td>Who can be hired as this type's clerk, replacing <code>Config.Clerk.options</code> (same shape). A property's own <code>clerks</code> overrides it. See <a href="../storefront/#clerks">Clerks</a>.</td>
+<td>Replaces <code>Config.Clerk.options</code> (same shape). A property's <code>clerks</code> overrides it. See <a href="../storefront/#clerks">Clerks</a>.</td>
 </tr>
 <tr>
 <td><code>clerkScenario</code></td>
-<td>What this type's clerks do at the counter, overriding <code>Config.Clerk.scenario</code>. A property's own <code>clerkScenario</code> overrides it.</td>
+<td>Overrides <code>Config.Clerk.scenario</code>. A property's <code>clerkScenario</code> overrides it.</td>
 </tr>
 <tr>
 <td><code>stayOpenWhileBuying</code></td>
-<td><code>true</code> or <code>false</code>: this type's <code>Config.StayOpenWhileBuying</code>.</td>
+<td>This type's <code>Config.StayOpenWhileBuying</code>.</td>
 </tr>
 <tr>
 <td><code>closeUnattended</code></td>
-<td>Minutes, or <code>false</code>: this type's <code>Config.Unattended.closeAfter</code>, e.g. <code>false</code> for offices that stay open during set hours.</td>
+<td>Minutes or <code>false</code>: this type's <code>Config.Unattended.closeAfter</code>, e.g. <code>false</code> for offices with set hours.</td>
 </tr>
 <tr>
 <td><code>onClockIn(src, id, rank)</code></td>
-<td>Runs on clocking in.</td>
+<td>Runs on clock-in.</td>
 </tr>
 <tr>
 <td><code>onShift(src, id, block)</code></td>
-<td>Runs for each block credited, the first right on clocking in, e.g. to pay wages.</td>
+<td>Runs per block credited, the first right on clock-in. Use it to pay wages.</td>
 </tr>
 <tr>
 <td><code>onClockOut(src, id, reason)</code></td>
-<td>Runs on clocking out. <code>reason</code> is <code>"clocked out"</code>, <code>"logged off"</code> (also on switching character), <code>"moved"</code>, <code>"no longer staff"</code> or <code>"changed hands"</code>.</td>
+<td>Runs on clock-out. <code>reason</code>: <code>"clocked out"</code>, <code>"logged off"</code> (also on switching character), <code>"moved"</code>, <code>"no longer staff"</code> or <code>"changed hands"</code>.</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="functions">Functions<a class="headerlink" href="#functions" title="Permanent link">&para;</a></h2>
-<p>The parts that depend on your framework or bank, server side:</p>
+<p>Server side, for your framework or bank:</p>
 <div class="table-wrapper"><table>
 <thead>
 <tr>
@@ -1568,24 +1730,24 @@
 <tbody>
 <tr>
 <td><code>CharName(charid)</code></td>
-<td>A character's name, also when they're offline. The default reads VORP's <code>characters</code> table.</td>
+<td>A character's name, offline too. Default reads VORP's <code>characters</code> table.</td>
 </tr>
 <tr>
 <td><code>PayOut(charid, amount)</code></td>
-<td>Pays a sold business's float to its old owner, offline too. Return <code>true</code> if paid.</td>
+<td>Pays a sold business's float to the old owner, offline too. Return <code>true</code> if paid.</td>
 </tr>
 <tr>
 <td><code>ClockIn(src, id, businessType, rank)</code></td>
-<td>Runs for every clock-in, before the type's <code>onClockIn</code>. Use it to put players on duty in your job scripts.</td>
+<td>Runs on every clock-in, before the type's <code>onClockIn</code>. Use it to put players on duty in your job scripts.</td>
 </tr>
 <tr>
 <td><code>ClockOut(src, id, businessType, reason)</code></td>
-<td>Runs for every clock-out. <code>src</code> may already be gone when <code>reason</code> is <code>"logged off"</code>.</td>
+<td>Runs on every clock-out. <code>src</code> may be gone when <code>reason</code> is <code>"logged off"</code>.</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="text">Text<a class="headerlink" href="#text" title="Permanent link">&para;</a></h2>
-<p>Every text players see (menus, prompts, notifications, the ledger's wording and the Discord post's fallback text) is in <code>config/lang.lua</code>: <code>Lang</code> for menus and prompts, <code>Notifs</code> for notifications, and <code>Lang.LedgerEntries</code> for the ledger. Don't edit <code>lang.lua</code>; set what you want to change in one of these, which load after it:</p>
+<p>All player-facing text (menus, prompts, notifications, ledger wording, Discord fallback text) is in <code>config/lang.lua</code>: <code>Lang</code> for menus and prompts, <code>Notifs</code> for notifications, <code>Lang.LedgerEntries</code> for the ledger. Don't edit <code>lang.lua</code>. Override in one of these, which load after it:</p>
 <div class="table-wrapper"><table>
 <thead>
 <tr>
@@ -1600,7 +1762,7 @@
 </tr>
 <tr>
 <td><code>config/lang.server-only.lua</code></td>
-<td>Your own server's text. Like <code>config.server-only.lua</code>, it's kept out of copies of the script you share.</td>
+<td>Your own server's text. Like <code>config.server-only.lua</code>, it's left out of copies of the script you share.</td>
 </tr>
 </tbody>
 </table></div>
@@ -1609,7 +1771,7 @@
 <span class="nv">Lang</span><span class="p">.</span><span class="py">LedgerEntries</span><span class="p">.</span><span class="py">sale</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Sold %s"</span>
 </code></pre></div>
 
-<p><code>%s</code>, <code>%d</code> and <code>%.2f</code> are filled in by the script (a name, a number, an amount): keep them, in the same order.</p>
+<p>Keep <code>%s</code>, <code>%d</code> and <code>%.2f</code> placeholders, in the same order.</p>
   </div>
 </article>
                                 <div id="bottom-navigation" class="mx-auto flex h-16 w-full max-w-2xl items-center justify-between gap-2 px-4 md:px-0">
@@ -1794,6 +1956,80 @@
                                 <a class="font-medium"
                                    style="font-size: 1.125rem;"
                                    href="../../tr-crafting/troubleshooting/">
+                                    
+                                    Troubleshooting
+                                    
+                                </a>
+                                
+                            </div>
+                        </details>
+                        
+                        <details >
+                            <summary class="text-2xl font-medium" style="cursor: pointer;">tr-deliveries
+                            </summary>
+                            <div class="flex flex-col gap-3"
+                                 style="padding: 0.75rem 0 0.25rem 1rem;">
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-deliveries/overview/">
+                                    
+                                    Overview
+                                    
+                                </a>
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-deliveries/installation/">
+                                    
+                                    Installation
+                                    
+                                </a>
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-deliveries/configuration/">
+                                    
+                                    Configuration
+                                    
+                                </a>
+                                
+                            </div>
+                        </details>
+                        
+                        <details >
+                            <summary class="text-2xl font-medium" style="cursor: pointer;">tr-fish-filet
+                            </summary>
+                            <div class="flex flex-col gap-3"
+                                 style="padding: 0.75rem 0 0.25rem 1rem;">
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-fish-filet/overview/">
+                                    
+                                    Overview
+                                    
+                                </a>
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-fish-filet/installation/">
+                                    
+                                    Installation
+                                    
+                                </a>
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-fish-filet/configuration/">
+                                    
+                                    Configuration
+                                    
+                                </a>
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-fish-filet/troubleshooting/">
                                     
                                     Troubleshooting
                                     

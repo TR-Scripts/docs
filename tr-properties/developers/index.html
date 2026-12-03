@@ -575,6 +575,167 @@
         data-state="closed"
         onclick="this.setAttribute('data-state', this.getAttribute('data-state') === 'closed' ? 'open' : 'closed')">
         
+        tr-deliveries
+        
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-chevron-right ml-auto transition-[stroke,rotate] duration-200 group-data-[state=open]/menu-button:rotate-90 group-data-[state=closed]/menu-button:stroke-muted-foreground">
+            <path d="m9 18 6-6-6-6"></path>
+        </svg>
+    </button>
+    <div data-state="open" data-slot="collapsible-content"
+        class="grid grid-rows-[0fr] transition-[grid-template-rows] peer-data-[state=open]/menu-button:grid-rows-[1fr] py-0.5">
+        <ul data-slot="sidebar-menu-sub" data-sidebar="menu-sub"
+            class="overflow-hidden ml-3.5 flex flex-col gap-0.5 border-l border-sidebar-border pl-2.5">
+
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-deliveries/overview/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Overview
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-deliveries/installation/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Installation
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-deliveries/configuration/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Configuration
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+        </ul>
+    </div>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    
+    <button data-slot="collapsible-trigger" data-sidebar="menu-button" data-size="default" data-active="false"
+        class="peer/menu-button group/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-open:hover:bg-sidebar-accent data-open:hover:text-sidebar-accent-foreground data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 [&amp;&gt;span:last-child]:truncate hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 text-[0.8rem] font-medium"
+        type="button" aria-expanded="true"
+        data-state="closed"
+        onclick="this.setAttribute('data-state', this.getAttribute('data-state') === 'closed' ? 'open' : 'closed')">
+        
+        tr-fish-filet
+        
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-chevron-right ml-auto transition-[stroke,rotate] duration-200 group-data-[state=open]/menu-button:rotate-90 group-data-[state=closed]/menu-button:stroke-muted-foreground">
+            <path d="m9 18 6-6-6-6"></path>
+        </svg>
+    </button>
+    <div data-state="open" data-slot="collapsible-content"
+        class="grid grid-rows-[0fr] transition-[grid-template-rows] peer-data-[state=open]/menu-button:grid-rows-[1fr] py-0.5">
+        <ul data-slot="sidebar-menu-sub" data-sidebar="menu-sub"
+            class="overflow-hidden ml-3.5 flex flex-col gap-0.5 border-l border-sidebar-border pl-2.5">
+
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-fish-filet/overview/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Overview
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-fish-filet/installation/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Installation
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-fish-filet/configuration/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Configuration
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-fish-filet/troubleshooting/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Troubleshooting
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+        </ul>
+    </div>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    
+    <button data-slot="collapsible-trigger" data-sidebar="menu-button" data-size="default" data-active="false"
+        class="peer/menu-button group/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-open:hover:bg-sidebar-accent data-open:hover:text-sidebar-accent-foreground data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 [&amp;&gt;span:last-child]:truncate hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 text-[0.8rem] font-medium"
+        type="button" aria-expanded="true"
+        data-state="closed"
+        onclick="this.setAttribute('data-state', this.getAttribute('data-state') === 'closed' ? 'open' : 'closed')">
+        
         tr-jobs
         
         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
@@ -1207,7 +1368,7 @@
     </div>
   </div>
   <div class="typography w-full flex-1 *:data-[slot=alert]:first:mt-0">
-    <p>tr-properties keeps the ownership, keys and doors; your script adds what's specific to it. tr-housing, tr-ranching and tr-business are built this way.</p>
+    <p>tr-properties handles ownership, keys and doors; your script adds the rest. tr-housing, tr-ranching and tr-business work this way.</p>
 <h2 id="server-exports">Server exports<a class="headerlink" href="#server-exports" title="Permanent link">&para;</a></h2>
 <div class="codehilite"><pre><span></span><code><span class="kd">local</span><span class="w"> </span><span class="nv">props</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">exports</span><span class="p">[</span><span class="s2">"tr-properties"</span><span class="p">]</span>
 </code></pre></div>
@@ -1224,12 +1385,12 @@
 <tr>
 <td><code>register(id, data)</code></td>
 <td></td>
-<td>Adds a property, in the same format as the config.</td>
+<td>Adds a property, same format as the config.</td>
 </tr>
 <tr>
 <td><code>get(id)</code></td>
 <td>table or <code>nil</code></td>
-<td><code>label</code>, <code>type</code>, <code>price</code>, <code>coords</code>, <code>lockable</code>, <code>storage</code>, <code>owner</code>, <code>locked</code>, plus <code>area</code> and <code>animals</code>.</td>
+<td><code>label</code>, <code>type</code>, <code>price</code>, <code>coords</code>, <code>lockable</code>, <code>storage</code>, <code>owner</code>, <code>locked</code>, <code>area</code>, <code>animals</code>.</td>
 </tr>
 <tr>
 <td><code>getOwner(id)</code></td>
@@ -1249,32 +1410,32 @@
 <tr>
 <td><code>hasAccess(src, id, ignoreLock?)</code></td>
 <td><code>boolean</code></td>
-<td>Owner, job member, master job or a fitting key.</td>
+<td>Owner, job member, master job or fitting key.</td>
 </tr>
 <tr>
 <td><code>isOwner(src, id)</code></td>
 <td><code>boolean</code></td>
-<td>The owning character, or a member of the owning job.</td>
+<td>Owning character, or a member of the owning job.</td>
 </tr>
 <tr>
 <td><code>setLocked(id, locked, hash?)</code></td>
 <td><code>boolean</code></td>
-<td>Locks or unlocks one door, or every door without a hash.</td>
+<td>Locks or unlocks one door, or every door without <code>hash</code>.</td>
 </tr>
 <tr>
 <td><code>purchase(src, id)</code></td>
 <td><code>ok, err</code></td>
-<td>Charges the price and gives the property and key, with all the usual checks.</td>
+<td>Charges the price and gives the property and key, with the usual checks.</td>
 </tr>
 <tr>
 <td><code>transfer(id, owner, src?)</code></td>
 <td><code>boolean</code></td>
-<td>Gives the property to <code>owner</code> (<code>{ kind, id }</code>). <code>src</code> gets the new key.</td>
+<td>Gives it to <code>owner</code> (<code>{ kind, id }</code>). <code>src</code> gets the new key.</td>
 </tr>
 <tr>
 <td><code>release(id)</code></td>
 <td><code>boolean</code></td>
-<td>Puts the property back on the market.</td>
+<td>Puts it back on the market.</td>
 </tr>
 <tr>
 <td><code>giveKey(src, id)</code></td>
@@ -1284,7 +1445,7 @@
 <tr>
 <td><code>changeLocks(id, src)</code></td>
 <td><code>ok, err</code></td>
-<td>A new lock, with its first key to <code>src</code>. Keeps the old lock if the key doesn't fit.</td>
+<td>New lock, first key to <code>src</code>. Keeps the old lock if the key doesn't fit.</td>
 </tr>
 <tr>
 <td><code>setProvider(name, value)</code></td>
@@ -1294,27 +1455,27 @@
 <tr>
 <td><code>getInventory(id)</code></td>
 <td>list or <code>nil</code></td>
-<td>Every stack in the property's storage: <code>item</code>, <code>label</code>, <code>image</code> (weapons use <code>Config.WeaponImage</code>), <code>amount</code>, <code>metadata</code>, <code>unique</code> (has metadata), <code>weapon</code>, and for weapons <code>weaponId</code> and <code>customized</code> (from <code>Config.Functions.CustomizedWeapons</code>). <code>nil</code> without storage, or until its inventory is registered at start.</td>
+<td>Every stack in storage: <code>item</code>, <code>label</code>, <code>image</code> (weapons use <code>Config.WeaponImage</code>), <code>amount</code>, <code>metadata</code>, <code>unique</code> (has metadata), <code>weapon</code>, plus <code>weaponId</code> and <code>customized</code> for weapons (from <code>Config.Functions.CustomizedWeapons</code>). <code>nil</code> without storage, or until its inventory is registered at start.</td>
 </tr>
 <tr>
 <td><code>weaponLabel(name)</code></td>
 <td>string or <code>nil</code></td>
-<td>A weapon's display name (e.g. <code>"Varmint Rifle"</code> for <code>WEAPON_RIFLE_VARMINT</code>), from <a href="../configuration/#functions"><code>Config.Functions.WeaponLabels</code></a>. <code>nil</code> if it isn't a known weapon.</td>
+<td>Weapon display name (e.g. <code>"Varmint Rifle"</code> for <code>WEAPON_RIFLE_VARMINT</code>), from <a href="../configuration/#functions"><code>Config.Functions.WeaponLabels</code></a>. <code>nil</code> if unknown.</td>
 </tr>
 <tr>
 <td><code>takeWeaponFromStorage(id, weaponId, src)</code></td>
 <td><code>ok, reason</code></td>
-<td>Moves one weapon from storage to the player. <code>reason</code> is <code>"carry"</code> (no room) or <code>"gone"</code>. Uses <a href="../configuration/#functions"><code>Config.Functions.TakeWeaponFromStorage</code></a>.</td>
+<td>Moves one weapon to the player. <code>reason</code> is <code>"carry"</code> (no room) or <code>"gone"</code>. Uses <a href="../configuration/#functions"><code>Config.Functions.TakeWeaponFromStorage</code></a>.</td>
 </tr>
 <tr>
 <td><code>takeFromStorage(id, item, amount, metadata?)</code></td>
 <td><code>boolean</code></td>
-<td>Takes items out of storage, only from stacks whose metadata matches exactly; without <code>metadata</code>, only plain stacks. All or nothing. Uses <a href="../configuration/#functions"><code>Config.Functions.TakeFromStorage</code></a>.</td>
+<td>Takes items only from stacks with exactly matching metadata; without <code>metadata</code>, only plain stacks. All or nothing. Uses <a href="../configuration/#functions"><code>Config.Functions.TakeFromStorage</code></a>.</td>
 </tr>
 <tr>
 <td><code>addToStorage(src, id, item, amount, metadata?)</code></td>
 <td><code>boolean</code></td>
-<td>Puts items into storage. <code>src</code> is the player it's credited to. <code>false</code> if they don't fit.</td>
+<td>Puts items into storage, credited to player <code>src</code>. <code>false</code> if they don't fit.</td>
 </tr>
 </tbody>
 </table></div>
@@ -1329,7 +1490,7 @@
 <tbody>
 <tr>
 <td><code>get(id)</code></td>
-<td>The property as the client sees it (label, doors and their lock states, storage, blip...).</td>
+<td>The property as the client sees it (label, doors and lock states, storage, blip...).</td>
 </tr>
 <tr>
 <td><code>canAccess(id)</code></td>
@@ -1337,7 +1498,7 @@
 </tr>
 <tr>
 <td><code>addStorageOption(type, label, key, onSelect)</code></td>
-<td>Adds a prompt next to <strong>Open Storage</strong> for every property of a type. <code>onSelect(id)</code> runs when it's pressed.</td>
+<td>Adds a prompt next to <strong>Open Storage</strong> for every property of a type. <code>onSelect(id)</code> runs on press.</td>
 </tr>
 <tr>
 <td><code>hideStorage(hidden)</code></td>
@@ -1345,21 +1506,20 @@
 </tr>
 </tbody>
 </table></div>
-<div class="codehilite"><pre><span></span><code><span class="nv">exports</span><span class="p">[</span><span class="s2">"tr-properties"</span><span class="p">]:</span><span class="nf">addStorageOption</span><span class="p">(</span><span class="s2">"house"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Open Wardrobe"</span><span class="p">,</span><span class="w"> </span><span class="s2">"INPUT_INTERACT_OPTION2"</span><span class="p">,</span><span class="w"> </span><span class="kr">function</span><span class="p">(</span><span class="nv">id</span><span class="p">)</span>
-<span class="w">    </span><span class="nf">OpenWardrobe</span><span class="p">()</span>
-<span class="kr">end</span><span class="p">)</span>
-</code></pre></div>
+<p>Storage options are lost when tr-properties restarts, so add them on <code>onClientResourceStart</code> too:</p>
+<div class="codehilite"><pre><span></span><code><span class="kd">local</span><span class="w"> </span><span class="kr">function</span><span class="w"> </span><span class="nf">addOptions</span><span class="p">()</span>
+<span class="w">    </span><span class="nv">exports</span><span class="p">[</span><span class="s2">"tr-properties"</span><span class="p">]:</span><span class="nf">addStorageOption</span><span class="p">(</span><span class="s2">"house"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Open Wardrobe"</span><span class="p">,</span><span class="w"> </span><span class="s2">"INPUT_INTERACT_OPTION2"</span><span class="p">,</span><span class="w"> </span><span class="kr">function</span><span class="p">(</span><span class="nv">id</span><span class="p">)</span>
+<span class="w">        </span><span class="nf">OpenWardrobe</span><span class="p">()</span>
+<span class="w">    </span><span class="kr">end</span><span class="p">)</span>
+<span class="kr">end</span>
 
-<p>Storage options are lost when tr-properties restarts. Add them again on <code>onClientResourceStart</code>:</p>
-<div class="codehilite"><pre><span></span><code><span class="nf">AddEventHandler</span><span class="p">(</span><span class="s2">"onClientResourceStart"</span><span class="p">,</span><span class="w"> </span><span class="kr">function</span><span class="p">(</span><span class="nv">resource</span><span class="p">)</span>
-<span class="w">    </span><span class="kr">if</span><span class="w"> </span><span class="nv">resource</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s2">"tr-properties"</span><span class="w"> </span><span class="kr">then</span>
-<span class="w">        </span><span class="nf">addOptions</span><span class="p">()</span>
-<span class="w">    </span><span class="kr">end</span>
+<span class="nf">AddEventHandler</span><span class="p">(</span><span class="s2">"onClientResourceStart"</span><span class="p">,</span><span class="w"> </span><span class="kr">function</span><span class="p">(</span><span class="nv">resource</span><span class="p">)</span>
+<span class="w">    </span><span class="kr">if</span><span class="w"> </span><span class="nv">resource</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s2">"tr-properties"</span><span class="w"> </span><span class="kr">then</span><span class="w"> </span><span class="nf">addOptions</span><span class="p">()</span><span class="w"> </span><span class="kr">end</span>
 <span class="kr">end</span><span class="p">)</span>
 </code></pre></div>
 
 <h2 id="events">Events<a class="headerlink" href="#events" title="Permanent link">&para;</a></h2>
-<p>Server events, for scripts that react to properties:</p>
+<p>Server events:</p>
 <div class="table-wrapper"><table>
 <thead>
 <tr>
@@ -1382,7 +1542,7 @@
 <tr>
 <td><code>tr-properties:storageOpened</code></td>
 <td><code>src, id</code></td>
-<td>A player opened a property's storage with a key.</td>
+<td>A player opened storage with a key.</td>
 </tr>
 <tr>
 <td><code>tr-properties:lockpicked</code></td>
@@ -1392,7 +1552,7 @@
 </tbody>
 </table></div>
 <h2 id="providers">Providers<a class="headerlink" href="#providers" title="Permanent link">&para;</a></h2>
-<p>A provider replaces one part of the script. Set it from your script when it starts:</p>
+<p>A provider replaces one part of the script. Set it when your script starts:</p>
 <div class="codehilite"><pre><span></span><code><span class="nv">exports</span><span class="p">[</span><span class="s2">"tr-properties"</span><span class="p">]:</span><span class="nf">setProvider</span><span class="p">(</span><span class="s2">"sale"</span><span class="p">,</span><span class="w"> </span><span class="s2">"external"</span><span class="p">)</span><span class="w"> </span><span class="c1">-- no buying at the door</span>
 </code></pre></div>
 
@@ -1422,7 +1582,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>Set <code>sale</code> back to <code>"door"</code> when your script stops, so properties can still be bought.</p>
+<p>Set <code>sale</code> back to <code>"door"</code> when your script stops.</p>
   </div>
 </article>
                                 <div id="bottom-navigation" class="mx-auto flex h-16 w-full max-w-2xl items-center justify-between gap-2 px-4 md:px-0">
@@ -1607,6 +1767,80 @@
                                 <a class="font-medium"
                                    style="font-size: 1.125rem;"
                                    href="../../tr-crafting/troubleshooting/">
+                                    
+                                    Troubleshooting
+                                    
+                                </a>
+                                
+                            </div>
+                        </details>
+                        
+                        <details >
+                            <summary class="text-2xl font-medium" style="cursor: pointer;">tr-deliveries
+                            </summary>
+                            <div class="flex flex-col gap-3"
+                                 style="padding: 0.75rem 0 0.25rem 1rem;">
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-deliveries/overview/">
+                                    
+                                    Overview
+                                    
+                                </a>
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-deliveries/installation/">
+                                    
+                                    Installation
+                                    
+                                </a>
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-deliveries/configuration/">
+                                    
+                                    Configuration
+                                    
+                                </a>
+                                
+                            </div>
+                        </details>
+                        
+                        <details >
+                            <summary class="text-2xl font-medium" style="cursor: pointer;">tr-fish-filet
+                            </summary>
+                            <div class="flex flex-col gap-3"
+                                 style="padding: 0.75rem 0 0.25rem 1rem;">
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-fish-filet/overview/">
+                                    
+                                    Overview
+                                    
+                                </a>
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-fish-filet/installation/">
+                                    
+                                    Installation
+                                    
+                                </a>
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-fish-filet/configuration/">
+                                    
+                                    Configuration
+                                    
+                                </a>
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-fish-filet/troubleshooting/">
                                     
                                     Troubleshooting
                                     

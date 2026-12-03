@@ -575,6 +575,167 @@
         data-state="closed"
         onclick="this.setAttribute('data-state', this.getAttribute('data-state') === 'closed' ? 'open' : 'closed')">
         
+        tr-deliveries
+        
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-chevron-right ml-auto transition-[stroke,rotate] duration-200 group-data-[state=open]/menu-button:rotate-90 group-data-[state=closed]/menu-button:stroke-muted-foreground">
+            <path d="m9 18 6-6-6-6"></path>
+        </svg>
+    </button>
+    <div data-state="open" data-slot="collapsible-content"
+        class="grid grid-rows-[0fr] transition-[grid-template-rows] peer-data-[state=open]/menu-button:grid-rows-[1fr] py-0.5">
+        <ul data-slot="sidebar-menu-sub" data-sidebar="menu-sub"
+            class="overflow-hidden ml-3.5 flex flex-col gap-0.5 border-l border-sidebar-border pl-2.5">
+
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-deliveries/overview/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Overview
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-deliveries/installation/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Installation
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-deliveries/configuration/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Configuration
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+        </ul>
+    </div>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    
+    <button data-slot="collapsible-trigger" data-sidebar="menu-button" data-size="default" data-active="false"
+        class="peer/menu-button group/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-open:hover:bg-sidebar-accent data-open:hover:text-sidebar-accent-foreground data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 [&amp;&gt;span:last-child]:truncate hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 text-[0.8rem] font-medium"
+        type="button" aria-expanded="true"
+        data-state="closed"
+        onclick="this.setAttribute('data-state', this.getAttribute('data-state') === 'closed' ? 'open' : 'closed')">
+        
+        tr-fish-filet
+        
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-chevron-right ml-auto transition-[stroke,rotate] duration-200 group-data-[state=open]/menu-button:rotate-90 group-data-[state=closed]/menu-button:stroke-muted-foreground">
+            <path d="m9 18 6-6-6-6"></path>
+        </svg>
+    </button>
+    <div data-state="open" data-slot="collapsible-content"
+        class="grid grid-rows-[0fr] transition-[grid-template-rows] peer-data-[state=open]/menu-button:grid-rows-[1fr] py-0.5">
+        <ul data-slot="sidebar-menu-sub" data-sidebar="menu-sub"
+            class="overflow-hidden ml-3.5 flex flex-col gap-0.5 border-l border-sidebar-border pl-2.5">
+
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-fish-filet/overview/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Overview
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-fish-filet/installation/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Installation
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-fish-filet/configuration/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Configuration
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-fish-filet/troubleshooting/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Troubleshooting
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+        </ul>
+    </div>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    
+    <button data-slot="collapsible-trigger" data-sidebar="menu-button" data-size="default" data-active="false"
+        class="peer/menu-button group/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-open:hover:bg-sidebar-accent data-open:hover:text-sidebar-accent-foreground data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 [&amp;&gt;span:last-child]:truncate hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 text-[0.8rem] font-medium"
+        type="button" aria-expanded="true"
+        data-state="closed"
+        onclick="this.setAttribute('data-state', this.getAttribute('data-state') === 'closed' ? 'open' : 'closed')">
+        
         tr-jobs
         
         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
@@ -1218,27 +1379,27 @@
 <tbody>
 <tr>
 <td><code>output</code></td>
-<td>What gets made: <code>{ { item = "plank", quantity = 2 } }</code>. A recipe can make several things. <code>quantity</code> defaults to 1. Leave out for an <a href="#actions">action</a>.</td>
+<td>What it makes: <code>{ { item = "plank", quantity = 2 } }</code>. Can be several items. <code>quantity</code> defaults to 1. Leave out for an <a href="#actions">action</a>.</td>
 </tr>
 <tr>
 <td><code>cost</code></td>
-<td>What it costs: items, money, gold or rol, or a choice of those. See <a href="#prices">Prices</a>. Leave out for a free recipe.</td>
+<td>Items, money, gold, rol, or a choice of those. See <a href="#prices">Prices</a>. Leave out for free.</td>
 </tr>
 <tr>
 <td><code>costLabels</code></td>
-<td>Names for each way of paying, shown on the <strong>Pay with</strong> slider.</td>
+<td>Names for each payment option on the <strong>Pay with</strong> slider.</td>
 </tr>
 <tr>
 <td><code>jobs</code></td>
-<td>Who can see and make it, on top of the location's and category's jobs. See <a href="#jobs">Jobs</a>.</td>
+<td>Extra job check on top of the location's and category's. See <a href="#jobs">Jobs</a>.</td>
 </tr>
 <tr>
 <td><code>limit</code></td>
-<td>The most of the output a player can hold. For an <a href="#actions">action</a>, how many times it can be done at once.</td>
+<td>Most of the output a player can hold. For an <a href="#actions">action</a>, how many can be done at once.</td>
 </tr>
 <tr>
 <td><code>animation</code></td>
-<td>Which animation from <code>Anims.Animations</code> to play. Defaults to <code>craft</code>.</td>
+<td>Animation from <code>Anims.Animations</code>. Default <code>craft</code>.</td>
 </tr>
 <tr>
 <td><code>weapon</code></td>
@@ -1246,60 +1407,59 @@
 </tr>
 <tr>
 <td><code>label</code></td>
-<td>The name shown in the menu. Defaults to the item's name.</td>
+<td>Menu name. Defaults to the item's name.</td>
 </tr>
 <tr>
 <td><code>image</code></td>
-<td>The image shown in the menu. Defaults to the item's image.</td>
+<td>Menu image. Defaults to the item's image.</td>
 </tr>
 <tr>
 <td><code>onCraft</code></td>
-<td>A function run on the server after each successful craft: <code>function(source) ... end</code>.</td>
+<td>Runs on the server after each successful craft: <code>function(source) ... end</code>.</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="prices">Prices<a class="headerlink" href="#prices" title="Permanent link">&para;</a></h2>
-<p><code>cost</code> takes anything jo_libs' pricing understands.</p>
-<p><strong>Items:</strong></p>
-<div class="codehilite"><pre><span></span><code><span class="nv">cost</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"hwood"</span><span class="p">,</span><span class="w"> </span><span class="nv">quantity</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">5</span><span class="w"> </span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"nails"</span><span class="p">,</span><span class="w"> </span><span class="nv">quantity</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
+<p><code>cost</code> takes anything jo_libs' pricing understands. Everything listed is paid:</p>
+<div class="codehilite"><pre><span></span><code><span class="nv">cost</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">money</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1000</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"hwood"</span><span class="p">,</span><span class="w"> </span><span class="nv">quantity</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">5</span><span class="w"> </span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"hammer"</span><span class="p">,</span><span class="w"> </span><span class="nv">keep</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
 </code></pre></div>
 
-<p><strong>Items and money together.</strong> Everything has to be paid:</p>
-<div class="codehilite"><pre><span></span><code><span class="nv">cost</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">money</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1000</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"earth_star"</span><span class="w"> </span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"fire_rose"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
-</code></pre></div>
-
-<p><strong>Tools.</strong> An item with <code>keep = true</code> must be in the player's inventory, but isn't used up:</p>
-<div class="codehilite"><pre><span></span><code><span class="nv">cost</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"iron"</span><span class="w"> </span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"hammer"</span><span class="p">,</span><span class="w"> </span><span class="nv">keep</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
-</code></pre></div>
-
-<p><strong>A choice of ways to pay.</strong> When the options are lists themselves, the player picks one with the <strong>Pay with</strong> slider in the menu (Q / E):</p>
+<p><code>keep = true</code> makes the item a tool: it must be in the inventory but isn't used up.</p>
+<p>To let the player choose how to pay, make each option its own list. They pick with the <strong>Pay with</strong> slider (Q / E), which starts on the option they can best afford. Only the chosen option is charged.</p>
 <div class="codehilite"><pre><span></span><code><span class="nv">cost</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="c1">-- option 1</span>
-<span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"rock"</span><span class="p">,</span><span class="w"> </span><span class="nv">quantity</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">10</span><span class="w"> </span><span class="p">},</span>
-<span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"wood"</span><span class="p">,</span><span class="w"> </span><span class="nv">quantity</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">5</span><span class="w"> </span><span class="p">},</span>
-<span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"coal"</span><span class="p">,</span><span class="w"> </span><span class="nv">quantity</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">4</span><span class="w"> </span><span class="p">},</span>
-<span class="w">    </span><span class="p">},</span>
-<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="c1">-- option 2</span>
-<span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"hwood"</span><span class="p">,</span><span class="w"> </span><span class="nv">quantity</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">5</span><span class="w"> </span><span class="p">},</span>
-<span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"wood"</span><span class="p">,</span><span class="w"> </span><span class="nv">quantity</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">5</span><span class="w"> </span><span class="p">},</span>
-<span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"porkfat"</span><span class="p">,</span><span class="w"> </span><span class="nv">quantity</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">5</span><span class="w"> </span><span class="p">},</span>
-<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"rock"</span><span class="p">,</span><span class="w"> </span><span class="nv">quantity</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">10</span><span class="w"> </span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"coal"</span><span class="p">,</span><span class="w"> </span><span class="nv">quantity</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">4</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span><span class="w">     </span><span class="c1">-- option 1</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"hwood"</span><span class="p">,</span><span class="w"> </span><span class="nv">quantity</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">5</span><span class="w"> </span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"porkfat"</span><span class="p">,</span><span class="w"> </span><span class="nv">quantity</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">5</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span><span class="w">  </span><span class="c1">-- option 2</span>
 <span class="p">},</span>
 <span class="nv">costLabels</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="s2">"Rocks &amp; coal"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Hardwood &amp; pork fat"</span><span class="w"> </span><span class="p">},</span>
 </code></pre></div>
 
-<p>The slider starts on the option the player can best afford, and only the chosen option is charged.</p>
 <div class="admonition note">
 <p class="admonition-title">Choices of a single cost</p>
-<p>For alternatives that are each a single cost ($10 <strong>or</strong> 1 gold), wrap each in its own list: <code>{ { { money = 10 } }, { { gold = 1 } } }</code>. A plain list of single costs, <code>{ { item = "a" }, { item = "b" } }</code>, means pay <strong>all</strong> of them.</p>
+<p>Single-cost options still need their own list: <code>{ { { money = 10 } }, { { gold = 1 } } }</code> is $10 <strong>or</strong> 1 gold. <code>{ { item = "a" }, { item = "b" } }</code> means pay <strong>both</strong>.</p>
 </div>
 <h2 id="jobs">Jobs<a class="headerlink" href="#jobs" title="Permanent link">&para;</a></h2>
-<p>Jobs can be set on the location, a category and a recipe:</p>
-<ul>
-<li><strong>The location's <code>jobs</code></strong> decide who gets the prompt at all.</li>
-<li><strong>A category's <code>jobs</code></strong> replace the location's for that category.</li>
-<li><strong>A recipe's <code>jobs</code></strong> are checked <strong>on top</strong>, for example a higher grade for one recipe. Players without one of them don't see the recipe.</li>
-</ul>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Set on</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Location</td>
+<td>Who gets the prompt at all.</td>
+</tr>
+<tr>
+<td>Category</td>
+<td>Replaces the location's jobs for that category.</td>
+</tr>
+<tr>
+<td>Recipe</td>
+<td>Checked on top, e.g. a higher grade. Players without it don't see the recipe.</td>
+</tr>
+</tbody>
+</table></div>
 <div class="codehilite"><pre><span></span><code><span class="p">[</span><span class="s2">"Lockpick"</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nv">jobs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"blacksmith"</span><span class="p">,</span><span class="w"> </span><span class="nv">minGrade</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
 <span class="w">    </span><span class="nv">output</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"lockpick"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
@@ -1308,7 +1468,7 @@
 </code></pre></div>
 
 <h2 id="actions">Actions<a class="headerlink" href="#actions" title="Permanent link">&para;</a></h2>
-<p>A recipe with no <code>output</code> that runs an <code>onCraft</code> is an <strong>action</strong>: boiling a canteen, cleaning something. Give it a <code>label</code>, since there's no item to take its name from:</p>
+<p>A recipe with no <code>output</code> and an <code>onCraft</code> is an action, like boiling a canteen. Give it a <code>label</code>, since there's no item name to use. The summary uses it: <em>"You crafted 1x Boil Canteen."</em></p>
 <div class="codehilite"><pre><span></span><code><span class="p">[</span><span class="s2">"BoilCanteen"</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nv">label</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Boil Canteen"</span><span class="p">,</span>
 <span class="w">    </span><span class="nv">cost</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"canteen"</span><span class="p">,</span><span class="w"> </span><span class="nv">keep</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
@@ -1319,14 +1479,35 @@
 <span class="p">},</span>
 </code></pre></div>
 
-<p>The summary uses the label: <em>"You crafted 1x Boil Canteen."</em></p>
 <h2 id="weapons-and-stack-limits">Weapons and stack limits<a class="headerlink" href="#weapons-and-stack-limits" title="Permanent link">&para;</a></h2>
-<p>jo_libs doesn't provide weapon names or stack limits, so:</p>
-<ul>
-<li><strong>On VORP,</strong> weapon names and images come from <code>vorp_inventory/config/weapons.lua</code>, and stack limits from the <code>items</code> table. tr-crafting waits for <code>vorp_inventory</code> to start, and reloads them when it restarts.</li>
-<li><strong>On other frameworks,</strong> weapons show a name made from their code (<code>WEAPON_FISHINGROD</code> becomes "Fishingrod"), and there are no stack limits unless you set <code>limit</code> on the recipe.</li>
-</ul>
-<p>Weapons are given with VORP's own weapon function on VORP, and as normal items (<code>weapon_fishingrod</code>) elsewhere.</p>
+<p>jo_libs doesn't provide weapon names or stack limits.</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th></th>
+<th>VORP</th>
+<th>Other frameworks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Weapon names and images</td>
+<td>From <code>vorp_inventory/config/weapons.lua</code></td>
+<td>Built from the code (<code>WEAPON_FISHINGROD</code> becomes "Fishingrod")</td>
+</tr>
+<tr>
+<td>Stack limits</td>
+<td>From the <code>items</code> table</td>
+<td>None, unless you set <code>limit</code> on the recipe</td>
+</tr>
+<tr>
+<td>Weapons given as</td>
+<td>VORP's weapon function</td>
+<td>Normal items (<code>weapon_fishingrod</code>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>On VORP, tr-crafting waits for <code>vorp_inventory</code> to start and reloads this data when it restarts.</p>
   </div>
 </article>
                                 <div id="bottom-navigation" class="mx-auto flex h-16 w-full max-w-2xl items-center justify-between gap-2 px-4 md:px-0">
@@ -1511,6 +1692,80 @@
                                 <a class="font-medium"
                                    style="font-size: 1.125rem;"
                                    href="../troubleshooting/">
+                                    
+                                    Troubleshooting
+                                    
+                                </a>
+                                
+                            </div>
+                        </details>
+                        
+                        <details >
+                            <summary class="text-2xl font-medium" style="cursor: pointer;">tr-deliveries
+                            </summary>
+                            <div class="flex flex-col gap-3"
+                                 style="padding: 0.75rem 0 0.25rem 1rem;">
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-deliveries/overview/">
+                                    
+                                    Overview
+                                    
+                                </a>
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-deliveries/installation/">
+                                    
+                                    Installation
+                                    
+                                </a>
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-deliveries/configuration/">
+                                    
+                                    Configuration
+                                    
+                                </a>
+                                
+                            </div>
+                        </details>
+                        
+                        <details >
+                            <summary class="text-2xl font-medium" style="cursor: pointer;">tr-fish-filet
+                            </summary>
+                            <div class="flex flex-col gap-3"
+                                 style="padding: 0.75rem 0 0.25rem 1rem;">
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-fish-filet/overview/">
+                                    
+                                    Overview
+                                    
+                                </a>
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-fish-filet/installation/">
+                                    
+                                    Installation
+                                    
+                                </a>
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-fish-filet/configuration/">
+                                    
+                                    Configuration
+                                    
+                                </a>
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-fish-filet/troubleshooting/">
                                     
                                     Troubleshooting
                                     
