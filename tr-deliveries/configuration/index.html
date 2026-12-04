@@ -1378,12 +1378,12 @@
 <tr>
 <td><code>Config.Debug</code></td>
 <td><code>false</code></td>
-<td>Logs to the console and sends logs to <code>Config.DebugWebhook</code> instead.</td>
+<td>Logs to the console and prints extra info.</td>
 </tr>
 <tr>
 <td><code>Config.Webhook</code></td>
-<td><code>""</code></td>
-<td>Discord webhook for mission started, completed and failed.</td>
+<td>none</td>
+<td>Discord webhook for mission started, completed and failed. Set with <code>set tr-deliveries-webhook "..."</code> in <code>server.cfg</code>.</td>
 </tr>
 <tr>
 <td><code>Config.Keys</code></td>
@@ -1399,6 +1399,11 @@
 <td><code>Config.SpeedBonus</code></td>
 <td><code>2.5</code></td>
 <td>Tip in $ per minute left on the timer.</td>
+</tr>
+<tr>
+<td><code>Config.MaxSpeed</code></td>
+<td><code>20.0</code></td>
+<td>Metres per second, as the crow flies. Deliveries faster than this are rejected as cheating.</td>
 </tr>
 </tbody>
 </table></div>

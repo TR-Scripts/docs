@@ -1370,14 +1370,18 @@
   <div class="typography w-full flex-1 *:data-[slot=alert]:first:mt-0">
     <p>Each owned business gets a post in a Discord <strong>forum</strong> channel. Owners change its text and image from <strong>Edit Business</strong>.</p>
 <div class="codehilite"><pre><span></span><code><span class="nv">Config</span><span class="p">.</span><span class="py">Discord</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nv">webhook</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">  </span><span class="c1">-- the forum channel's webhook</span>
-<span class="w">    </span><span class="nv">botToken</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w"> </span><span class="c1">-- a bot with Manage Threads</span>
+<span class="w">    </span><span class="nv">webhook</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">convar</span><span class="p">(</span><span class="s2">"tr-business-forum-webhook"</span><span class="p">),</span><span class="w"> </span><span class="c1">-- the forum channel's webhook</span>
+<span class="w">    </span><span class="nv">botToken</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">convar</span><span class="p">(</span><span class="s2">"tr-business-bot-token"</span><span class="p">),</span><span class="w">    </span><span class="c1">-- a bot with Manage Threads</span>
 <span class="w">    </span><span class="nv">tags</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nv">open</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Open"</span><span class="p">,</span><span class="w"> </span><span class="nv">closed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Closed"</span><span class="w"> </span><span class="p">},</span>
 <span class="w">    </span><span class="nv">spacing</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1500</span><span class="p">,</span><span class="w">   </span><span class="c1">-- ms between requests</span>
 <span class="p">}</span>
 </code></pre></div>
 
-<p>Put the webhook and bot token in <code>config.server-only.lua</code> and keep it out of version control.</p>
+<p>Set them in <code>server.cfg</code>, not the config. Use <code>set</code>, not <code>sets</code>, which would make them public:</p>
+<div class="codehilite"><pre><span></span><code><span class="na">set tr-business-forum-webhook "https</span><span class="o">:</span><span class="s">//discord.com/api/webhooks/..."</span>
+<span class="na">set tr-business-bot-token "..."</span>
+</code></pre></div>
+
 <div class="table-wrapper"><table>
 <thead>
 <tr>

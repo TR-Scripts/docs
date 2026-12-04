@@ -1368,7 +1368,7 @@
     </div>
   </div>
   <div class="typography w-full flex-1 *:data-[slot=alert]:first:mt-0">
-    <p>Settings live in <code>config.lua</code>. Business types, the Discord webhook and bot token, and <code>Config.Functions</code> go in <code>config.server-only.lua</code>.</p>
+    <p>Settings live in <code>config.lua</code>. Business types and <code>Config.Functions</code> go in <code>config.server-only.lua</code>. Webhooks and the bot token are set in <code>server.cfg</code> (see <a href="../discord/">Discord</a>).</p>
 <h2 id="general">General<a class="headerlink" href="#general" title="Permanent link">&para;</a></h2>
 <div class="table-wrapper"><table>
 <thead>
@@ -1386,8 +1386,8 @@
 </tr>
 <tr>
 <td><code>Config.Webhook</code></td>
-<td><code>false</code></td>
-<td>Discord webhook for logs: cash, sales, staff, opening and closing.</td>
+<td>none</td>
+<td>Discord webhook for logs: cash, sales, staff, opening and closing. Set with <code>set tr-business-webhook "..."</code> in <code>server.cfg</code>.</td>
 </tr>
 <tr>
 <td><code>Config.RegisterDistance</code></td>
