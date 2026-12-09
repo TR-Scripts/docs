@@ -516,6 +516,21 @@
             
             <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
     <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../tr-business/sections/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Sections
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
         data-size="default" href="../../tr-business/discord/"
         class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
         
@@ -1560,7 +1575,7 @@
       </div>
       
       <p id="summary" class="text-muted-foreground text-[1.05rem] text-balance sm:text-base">
-        Managing jobs from the server console
+        Managing jobs from the server console, and clocking into any job as an admin
       </p>
       
     </div>
@@ -1571,7 +1586,14 @@
     </div>
   </div>
   <div class="typography w-full flex-1 *:data-[slot=alert]:first:mt-0">
-    <p>Run these from the server console.</p>
+    <h2 id="alljobs-in-game"><code>/alljobs</code> (in game)<a class="headerlink" href="#alljobs-in-game" title="Permanent link">&para;</a></h2>
+<p>Opens a menu of every job by name and grade (<code>doctor 1</code>, <code>doctor 2</code>, <code>gunsmith 1</code>...), with its label underneath. Pick one to clock into it. You don't need the job assigned, the switching cooldown doesn't apply, and it's logged to the webhook.</p>
+<p>Only players allowed the <code>command.alljobs</code> ace can use it:</p>
+<div class="codehilite"><pre><span></span><code>add_ace group.admin command.alljobs allow
+</code></pre></div>
+
+<h2 id="console-commands">Console commands<a class="headerlink" href="#console-commands" title="Permanent link">&para;</a></h2>
+<p>Run these from the server console.</p>
 <h2 id="getjobs-playerid"><code>getjobs [playerID]</code><a class="headerlink" href="#getjobs-playerid" title="Permanent link">&para;</a></h2>
 <p>Lists all of a player's job assignments.</p>
 <div class="codehilite"><pre><span></span><code>getjobs 1
@@ -1766,6 +1788,14 @@
                                    href="../../tr-business/storefront/">
                                     
                                     Storefront
+                                    
+                                </a>
+                                
+                                <a class="font-medium"
+                                   style="font-size: 1.125rem;"
+                                   href="../../tr-business/sections/">
+                                    
+                                    Sections
                                     
                                 </a>
                                 
@@ -2261,6 +2291,18 @@
         
         
         
+        
+        <a href="#alljobs-in-game" data-active="false" data-depth="2">
+            /alljobs (in game)
+        </a>
+        
+
+        
+        <a href="#console-commands" data-active="false" data-depth="2">
+            Console commands
+        </a>
+        
+
         
         <a href="#getjobs-playerid" data-active="false" data-depth="2">
             getjobs [playerID]
