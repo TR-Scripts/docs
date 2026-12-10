@@ -1943,14 +1943,15 @@
 </tbody>
 </table></div>
 <p>An item on both lists shows in both. Without a whitelist, a list shows what's in storage plus anything already priced (Selling) or bought (Buying).</p>
-<p>Staff stock the storefront by putting items in storage. Customers only see priced items, only while the business is open with a clerk. They get a grid of item pictures (from the inventory's item list) with stock counts; each click buys one.</p>
+<p>Staff stock the storefront by putting items in storage. Customers only see priced items, only while the business is open with a clerk. They get a grid of item pictures (from the inventory's item list) with stock counts; each click buys one. Weapons get their own <strong>Weapons</strong> tile with a grid of their own, like a section.</p>
+<p>The grid shows <code>Config.Shop.gridRows</code> rows (default <code>4</code>) before it scrolls. Much more than that and the price under the grid gets pushed off the menu.</p>
 <h2 id="buying-materials">Buying materials<a class="headerlink" href="#buying-materials" title="Permanent link">&para;</a></h2>
 <p>The clerk buys items from players with register cash, into storage. Per item, staff set:</p>
 <ul>
 <li><strong>Buy for</strong>: price per item.</li>
 <li><strong>Buy up to</strong>: stops buying once storage holds this many. Capped at <code>Config.Shop.buyMaxStock</code> (default <code>100</code>) or the type's <code>buyMaxStock</code>.</li>
 </ul>
-<p>At the clerk, the <strong>Sell</strong> tile shows what's wanted, the price and how many the player has. Each click sells one. It's refused, and the player keeps the item, if the register can't pay, the clerk has enough, or storage is full.</p>
+<p>At the clerk, the <strong>Sell</strong> tile (always the first tile) shows what's wanted, the price and how many the player has. Each click sells one. It's refused, and the player keeps the item, if the register can't pay, the clerk has enough, or storage is full.</p>
 <p>The clerk only buys items on <code>buyItems</code>, never weapons, and takes no cut. Bought items are stored without metadata.</p>
 <h3 id="buy-only">Buy-only<a class="headerlink" href="#buy-only" title="Permanent link">&para;</a></h3>
 <p>With <code>prices = false</code> but <code>clerk</code> allowed, the business only buys: nothing is for sale and customers only see what's wanted. E.g. a doctor's office buying supplies:</p>
@@ -1969,7 +1970,7 @@
 <h2 id="weapons">Weapons<a class="headerlink" href="#weapons" title="Permanent link">&para;</a></h2>
 <p>Weapons only sell with <code>allowSellWeapons</code> on (<code>Config.Shop.allowSellWeapons</code>, default <code>false</code>, or the type's). They must still be on <code>sellItems</code> if there is one.</p>
 <p>Customized weapons also need <code>sellCustomWeapons</code> (<code>Config.Shop.sellCustomWeapons</code>, default <code>false</code>, or the type's). A weapon is customized if it has customization components (sights, rifling, finishes, engravings) or a custom name or description; tr-properties' <a href="../../tr-properties/configuration/#functions"><code>Config.Functions.CustomizedWeapons</code></a> decides. Unsold ones stay in storage for staff to take out.</p>
-<p>Weapons are priced by name, and each one in storage gets its own line. The buyer gets that exact weapon with its serial, ammo and components (plus custom label and description, where customized weapons sell). Wear (degradation, dirt, rust) isn't kept. If the buyer can't carry another weapon, they're refunded and it stays in storage.</p>
+<p>Weapons are priced by name, and plain ones of the same kind stack into one tile with a count. Customized ones get their own tile each. The buyer gets one of the stack (or that exact customized weapon) with its serial, ammo and components (plus custom label and description, where customized weapons sell). Wear (degradation, dirt, rust) isn't kept. If the buyer can't carry another weapon, they're refunded and it stays in storage.</p>
 <h2 id="a-sale">A sale<a class="headerlink" href="#a-sale" title="Permanent link">&para;</a></h2>
 <p>Per click:</p>
 <ol>
