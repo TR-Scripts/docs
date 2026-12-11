@@ -1841,6 +1841,7 @@
 
 <h2 id="state">State<a class="headerlink" href="#state" title="Permanent link">&para;</a></h2>
 <p><code>GlobalState["tr-trains:&lt;line&gt;"]</code> holds <code>{ coords, conductor }</code>: where the train is (spawned or not), updated every 2 seconds, and its conductor's network id while it's spawned.</p>
+<p>Every coach has <code>Entity(coach).state.trCoach == true</code>. Scripts that clean up stuck or abandoned wagons should skip it.</p>
   </div>
 </article>
                                 <div id="bottom-navigation" class="mx-auto flex h-16 w-full max-w-2xl items-center justify-between gap-2 px-4 md:px-0">

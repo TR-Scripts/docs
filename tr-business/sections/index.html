@@ -1916,9 +1916,17 @@
 <td><code>fov</code></td>
 <td>Field of view.</td>
 </tr>
+<tr>
+<td><code>place</code></td>
+<td>Optional, instead of the framing above. <code>function(spot, turn)</code> returning the camera's position, the point it looks at, and optionally its fov, for the section's own camera. <code>turn</code> is how far A and D have turned it, within <code>turn</code> below. kd_stable's markets use it for the stable's own preview camera.</td>
+</tr>
+<tr>
+<td><code>turn</code></td>
+<td>Optional. How far A and D can circle either way from <code>angle</code>, in degrees, for somewhere with walls nearby. Leave it out to go all the way round.</td>
+</tr>
 </tbody>
 </table></div>
-<p>While previewing, A and D circle the camera around <code>target</code> instead of moving the player, with an A/D <strong>Rotate</strong> prompt; <code>shift</code> stays on screen as it turns. With <code>instance = true</code> the player gets their own routing bucket while previewing, like kd_stable's stable menu, so other players and their horses don't stand in the way; the clerk and preview are local, so they stay. They leave it when they leave the section, the counter, or the business stops serving. These must not yield either: spawn props or peds in a <code>CreateThread</code>.</p>
+<p>The game only loads full detail around the player, so for a spot more than 30 m away (say, a stable down the road) the player is moved there while the camera's on it: invisible to everyone, frozen, with no collision. They're put back when they leave the preview, close the shop, or buy (buying still needs them at the counter). <code>Config.Shop.previewDistance</code> (250 m) is how far that can be from the clerk. While previewing, A and D circle the camera around <code>target</code> instead of moving the player, with an A/D <strong>Rotate</strong> prompt; <code>shift</code> stays on screen as it turns. With <code>instance = true</code> the player gets their own routing bucket while previewing, like kd_stable's stable menu, so other players and their horses don't stand in the way; the clerk and preview are local, so they stay. They leave it when they leave the section, the counter, or the business stops serving. These must not yield either: spawn props or peds in a <code>CreateThread</code>.</p>
 <h2 id="actions">Actions<a class="headerlink" href="#actions" title="Permanent link">&para;</a></h2>
 <p>An action is a tile that hands over to your script when clicked. tr-business only shows it while the business is open with its clerk at the counter. An action keeps the business from being closed as idle, so an office with no storefront and only actions still works.</p>
 <p>Server side, register it with <code>action = true</code> and no <code>list</code> or <code>deliver</code>:</p>
@@ -2013,6 +2021,8 @@
 </table></div>
 <h2 id="example-kd_stable-horse-market">Example: kd_stable horse market<a class="headerlink" href="#example-kd_stable-horse-market" title="Permanent link">&para;</a></h2>
 <p>kd_stable's <code>modules/horseMarket</code> uses a section. Horse trainers list horses kept at a stable they work at, and the clerk at that stable's business sells them. The register gets the price, minus the clerk's cut. See <code>Config.HorseMarket</code> in kd_stable's <code>overwriteConfig.lua</code>.</p>
+<h2 id="example-kd_stable-wagon-market">Example: kd_stable wagon market<a class="headerlink" href="#example-kd_stable-wagon-market" title="Permanent link">&para;</a></h2>
+<p><code>modules/wagonMarket</code> works the same way for wagons. Carpenters list a wagon from the stable's wagon manager, and the clerk at the carpenter business for that stable sells it. The wagon is shown at the stable's wagon preview spot, with <code>turn</code> keeping the camera clear of the stable's walls. A listed wagon can't be taken out or have its locker opened, and its locker must be empty to list it. See <code>Config.WagonMarket</code> in kd_stable's <code>overwriteConfig.lua</code>.</p>
   </div>
 </article>
                                 <div id="bottom-navigation" class="mx-auto flex h-16 w-full max-w-2xl items-center justify-between gap-2 px-4 md:px-0">
@@ -2817,6 +2827,12 @@
         
         <a href="#example-kd_stable-horse-market" data-active="false" data-depth="2">
             Example: kd_stable horse market
+        </a>
+        
+
+        
+        <a href="#example-kd_stable-wagon-market" data-active="false" data-depth="2">
+            Example: kd_stable wagon market
         </a>
         
 
