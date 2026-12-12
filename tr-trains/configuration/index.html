@@ -1881,6 +1881,10 @@
 <td><code>true</code>: the NPC conductor can't be hurt, and players can't take over the engine. <code>false</code>: players can kill or pull out the conductor and drive or stop the train. The timetable follows wherever they take it, and shows Delayed while it's stopped. Once everyone has left, it despawns and comes back with a new conductor from where it got to.</td>
 </tr>
 <tr>
+<td><code>Config.ConductorModel</code></td>
+<td>The ped put in the cab when the game spawns a train without a conductor, which can happen when another resource replaces <code>popgroups.ymt</code>. Also used to replace a missing conductor when <code>ProtectConductor</code> is on. <code>false</code>: leave the cab empty.</td>
+</tr>
+<tr>
 <td><code>Config.TimetablePrompt</code></td>
 <td>Show a "Timetable" prompt at each station.</td>
 </tr>
