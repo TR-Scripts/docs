@@ -1826,6 +1826,7 @@
 <ul>
 <li>The ship ties up at each dock for <code>dockTime</code> seconds, then sails on to the next along its recorded route.</li>
 <li>With no player near, it sails on without a ship. When someone comes close, it appears wherever it should be by then. Out on the water that's within 250 m (<code>controlDistance</code>), as a player's game only keeps a ship moving that far out; the closest player's game takes it over when needed.</li>
+<li>Only players in the main world count. Someone in an instance, such as tr-boats' or kd_stable's menu, can't see the ship, so it carries on without them. If the player whose game was sailing the ship goes into an instance or leaves, and nobody else takes it over within 5 seconds, the ship is replaced and reappears where it should be.</li>
 <li>Ships can't turn round in a dock, so at the ends of the line everyone is put ashore while it's swapped for one facing out, and passengers going on are put back aboard. The countdown starts after.</li>
 <li>While it's tied up, passengers can get off (<code>boardKey</code>) and board again before it sails. If they're still ashore when it leaves, their ticket's used.</li>
 </ul>

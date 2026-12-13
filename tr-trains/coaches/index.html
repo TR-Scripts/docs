@@ -1825,12 +1825,14 @@
     <p>At a coach stop, a player picks a destination from an A–Z list showing each one's distance, and pays the fare. A coach with an NPC driver drives up to the stop, waits while people board, then drives them there. Anyone else at the stop can pay to join before it leaves. The settings are in <code>config/coaches.lua</code>.</p>
 <p>How a coach run goes:</p>
 <ol>
-<li>The coach spawns down the road and pulls up at the pickup. If the spawn point doesn't clear in time, the booking is refunded.</li>
+<li>The coach spawns on a main road about 100 m away and pulls up at the pickup. It never uses a side road, where it could be cut off from the pickup. With no main road around, a rider comes instead (see below), or with <code>backupRider = false</code> the booking is refunded. If the spawn point doesn't clear in time, the booking is refunded.</li>
 <li>Passengers have <code>boardTime</code> seconds to climb aboard. Getting on takes a passenger seat, not the driver's.</li>
 <li>At the destination everyone gets off and the coach drives on until the game despawns it.</li>
 </ol>
+<p>If the player whose game drives the coach goes into an instance (such as tr-boats' or kd_stable's menu) or leaves, the nearest player in the main world takes it over after 5 seconds. If nobody can within 10 seconds, the coach stops for good, like a stuck one.</p>
 <h2 id="riders">Riders<a class="headerlink" href="#riders" title="Permanent link">&para;</a></h2>
 <p>Coaches only drive main roads. A stop with no main road within 50 m of its <code>pickup</code> (e.g. Colter) is horse-only, as is any stop with <code>horse = true</code>. Trips to or from one get a rider on horseback instead of a coach, and the menu says so. Horse-only stops are called Travel Stops.</p>
+<p>Unless <code>backupRider</code> is <code>false</code>, a rider also comes when a coach was booked but there's no main road about 100 m from the pickup to bring it in on. The player who booked rides with them. Anyone who joined is refunded, since a rider only takes one passenger. If the rider can't come either, the booking is refunded.</p>
 <p>The rider comes from about 100 m away and follows the roads, small ones included. Mount the horse as normal to sit behind them; they set off once you're on, or when <code>boardTime</code> runs out. Only the player who booked can get on. At the destination you're put down and the rider heads back the way they came.</p>
 <div class="table-wrapper"><table>
 <thead>
@@ -1885,6 +1887,10 @@
 <td>Prop placed at every stop's <code>coords</code>, facing the player. <code>false</code> for none.</td>
 </tr>
 <tr>
+<td><code>backupRider</code></td>
+<td>With no main road about 100 m from the pickup to bring a coach in on, a rider comes instead. <code>false</code>: the booking is refunded.</td>
+</tr>
+<tr>
 <td><code>horse</code></td>
 <td>Riders: <code>models</code> and <code>riders</code> (one of each picked at random), <code>pace</code> (1 walk, 2 lope, 3 gallop), <code>townPace</code> (inside towns), <code>label</code> (blip name for horse-only stops) and <code>tack</code> (shop item hashes from <a href="https://github.com/femga/rdr3_discoveries/blob/master/clothes/cloth_hash_names.lua">rdr3_discoveries</a>, <code>false</code> to leave one off).</td>
 </tr>
@@ -1892,7 +1898,7 @@
 </table></div>
 <h2 id="stops">Stops<a class="headerlink" href="#stops" title="Permanent link">&para;</a></h2>
 <p><code>Config.CoachStops</code> lists the stops. <code>coords</code> is the sign the prompt shows at, and where the <code>marker</code> prop stands. Make it a <code>vector4</code> to set the heading you face it from; the marker faces the other way, towards you. Without one, it faces away from the road. <code>pickup</code> is where the coach or rider stops.</p>
-<p>Optional: <code>rotation = vector3(x, y, z)</code> (the marker's exact rotation, e.g. on a slope), <code>horse = true</code> (always a rider), <code>spawn</code> (where the coach appears; otherwise a road about 100 m away), <code>destinations = { stop, ... }</code> (only these) and <code>fares</code>.</p>
+<p>Optional: <code>rotation = vector3(x, y, z)</code> (the marker's exact rotation, e.g. on a slope), <code>horse = true</code> (always a rider), <code>spawn</code> (where the coach appears; otherwise a main road about 100 m away), <code>destinations = { stop, ... }</code> (only these) and <code>fares</code>.</p>
 <p>The driver picks its own way, and on long trips that can be a big detour. To set the way, give a stop <code>routes</code>: waypoints on the road to another stop, in order. The coach drives through each one, then on to the stop. The trip back uses the same points in reverse, unless the other stop has its own route.</p>
 <div class="codehilite"><pre><span></span><code><span class="nv">blackwater</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nv">label</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Blackwater"</span><span class="p">,</span>
